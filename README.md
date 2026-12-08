@@ -65,7 +65,7 @@ The thesis investigates how discrete Facebook Reaction types (Like, Love, Haha, 
 
 ### Journal Article
 
-**[1]** **Anwar, S.**, & Giglietto, F. (2024). Facebook Reactions as Emotional Indicators: Analyzing Public Engagement with COVID-19 Pandemic News on Indian Media Platforms During the Early Lockdown Phase. *Frontiers in Sociology*, 9, 1379265.
+**[1]** **Anwar, S.**, & Giglietto, F. (2024). Facebook reactions in the context of politics and social issues: A systematic literature review. *Frontiers in Sociology*, 9, 1379265.
 🔗 DOI: [10.3389/fsoc.2024.1379265](https://doi.org/10.3389/fsoc.2024.1379265) · 🔓 Open Access
 
 ### Working Paper
@@ -84,7 +84,7 @@ The thesis investigates how discrete Facebook Reaction types (Like, Love, Haha, 
 
 | Source | Live Count | DOI |
 |:---:|:---:|:---:|
-| <img src="https://img.shields.io/badge/Semantic%20Scholar-Citations-7B68EE?style=flat-square&logo=semanticscholar&logoColor=white" /> | <a href="https://www.semanticscholar.org/paper/Facebook-Reactions-as-Emotional-Indicators%3A-Public-Anwar-Giglietto/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsawoodanwar.github.io%2Fcitations.json&query=%24.frontiers2024.semanticScholar&label=citations&color=7B68EE&style=flat-square" /></a> | `10.3389/fsoc.2024.1379265` |
+| <img src="https://img.shields.io/badge/Semantic%20Scholar-Citations-7B68EE?style=flat-square&logo=semanticscholar&logoColor=white" /> | <a href="https://doi.org/10.3389/fsoc.2024.1379265"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsawoodanwar.github.io%2Fcitations.json&query=%24.frontiers2024.semanticScholar&label=citations&color=7B68EE&style=flat-square" /></a> | `10.3389/fsoc.2024.1379265` |
 | <img src="https://img.shields.io/badge/Crossref-Citations-FF6B35?style=flat-square&logo=crossref&logoColor=white" /> | <a href="https://doi.org/10.3389/fsoc.2024.1379265"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsawoodanwar.github.io%2Fcitations.json&query=%24.frontiers2024.crossref&label=citations&color=FF6B35&style=flat-square" /></a> | `10.3389/fsoc.2024.1379265` |
 | <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white" /> | <a href="https://scholar.google.com/citations?user=Z2kACpkAAAAJ&hl=en">View profile →</a> | Full metrics &amp; h-index |
 
@@ -142,7 +142,7 @@ The thesis investigates how discrete Facebook Reaction types (Like, Love, Haha, 
 `R` `Python` `Facebook` `COVID-19` `India` `NLP` `BERTopic` `Sentiment Analysis` `Time-Series`
 
 Core repository for the doctoral dissertation. Multi-method analysis of Facebook Reactions (68,319 posts, 2020–2022) as emotional indicators of public engagement with COVID-19 news across *The Times of India*, *The Hindu*, *Indian Express*, and *Hindustan Times*.
-📝 *Linked publication:* [Frontiers in Sociology, 2024](https://doi.org/10.3389/fsoc.2024.1379265)
+📝 *Doctoral thesis:* [University of Urbino Carlo Bo, 2025](https://ora.uniurb.it/handle/11576/2761691)
 
 ---
 
