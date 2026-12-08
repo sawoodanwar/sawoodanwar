@@ -28,5 +28,7 @@ jobs:
           target_branch: output
           build_dir: dist
           keep_history: true
+          author: Sawood Anwar <111611775+sawoodanwar@users.noreply.github.com>
+          committer: Sawood Anwar <111611775+sawoodanwar@users.noreply.github.com>
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
